@@ -1,0 +1,15 @@
+{
+  "deload": false,
+  "sets": [
+    {
+      "lift": "squat",
+      "weight": 60,
+      "reps": 5
+    },
+    {
+      "lift": "squat",
+      "weight": 60,
+      "reps": 6
+    }
+  ]
+}
